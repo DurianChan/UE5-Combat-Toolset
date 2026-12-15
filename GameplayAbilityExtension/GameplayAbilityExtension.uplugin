@@ -1,0 +1,18 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "Gameplay Ability Extension",
+  "Description": "Configuration-driven state machines for Gameplay Abilities.",
+  "Category": "Gameplay",
+  "EnabledByDefault": true,
+  "CanContainContent": true,
+  "Modules": [
+    { "Name": "GameplayAbilityExtension", "Type": "Runtime", "LoadingPhase": "Default" },
+    { "Name": "GameplayAbilityExtensionEditor", "Type": "Editor", "LoadingPhase": "Default" }
+  ],
+  "Plugins": [
+    { "Name": "GameplayAbilities", "Enabled": true },
+    { "Name": "GameplayMessageRouter", "Enabled": true }
+  ]
+}
